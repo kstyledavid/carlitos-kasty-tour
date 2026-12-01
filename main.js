@@ -41,7 +41,7 @@ const LISTA_CONCIERTOS = [
         anio: "2026",
         dia: "28",
         mes: "nov",
-        sala: "Sala Kaya",
+        sala: "Sala Kaya - sold out",
         lugar: "SANTANDER",
         enlace: "https://www.salakaya.com/concierto-santander/k-style-y-carlos-perez-santander-noviembre-2026"
     },
