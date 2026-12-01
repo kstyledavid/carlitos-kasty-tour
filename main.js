@@ -79,14 +79,6 @@ const LISTA_CONCIERTOS = [
     },
     {
         anio: "2027",
-        dia: "30",
-        mes: "ene",
-        sala: "247 Technoclub",
-        lugar: "GURÚ DANCE CLUB, MURCIA",
-        enlace: "https://site.fourvenues.com/es/247-techno-club-null/events/carlitos-y-kasty-todo-el-rato-30-01-2027-QFSD"
-    },
-    {
-        anio: "2027",
         dia: "06",
         mes: "feb",
         sala: "Albéniz",
